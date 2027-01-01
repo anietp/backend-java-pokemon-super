@@ -1,6 +1,8 @@
 package pokemon;
 
-public class GrassPokemon extends Pokemon {
+import pokemon.types.Electric;
+
+public class GrassPokemon extends Pokemon implements Electric {
     private int leafCount;
     private int growthSpeed;
 
@@ -47,5 +49,10 @@ public class GrassPokemon extends Pokemon {
                 ", leafCount=" + leafCount +
                 ", growthSpeed=" + growthSpeed +
                 '}';
+    }
+
+    @Override
+    public void thunder() {
+        System.out.println(getName() + " strikes with thunder");
     }
 }

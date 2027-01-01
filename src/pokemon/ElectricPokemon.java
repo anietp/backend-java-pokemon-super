@@ -1,6 +1,8 @@
 package pokemon;
 
-public class ElectricPokemon extends Pokemon {
+import pokemon.types.Electric;
+
+public class ElectricPokemon extends Pokemon implements Electric {
     private int voltage;
     private int chargeLevel;
 
@@ -10,6 +12,7 @@ public class ElectricPokemon extends Pokemon {
         this.chargeLevel = chargeLevel;
     }
 
+    @Override
     public void thunder() {
         System.out.println(getName() + " strikes with thunder of " + voltage + " volts");
     }

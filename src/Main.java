@@ -25,6 +25,7 @@ public class Main {
         bulbasaur.speaks("Here! A grasprietje...");
         bulbasaur.leafStorm();
         bulbasaur.solarBeam();
+        bulbasaur.thunder();
 
         ElectricPokemon pikachu = new ElectricPokemon("Pikachu", 40, 100, 200);
         pikachu.eats();
